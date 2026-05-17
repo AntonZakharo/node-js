@@ -1,0 +1,27 @@
+{
+  "name": "node-js",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/AntonZakharo/node-js#readme",
+  "bugs": {
+    "url": "https://github.com/AntonZakharo/node-js/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AntonZakharo/node-js.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "prettier": "^3.8.3"
+  }
+}
